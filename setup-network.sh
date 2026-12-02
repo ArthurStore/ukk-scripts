@@ -1,5 +1,5 @@
 #!/bin/bash
-# --- Ukk-Scripts Network & DNS Setup ---
+# --- UKK-Scripts Interactive Network & DNS Config ---
 
 # Warna
 CYAN='\033[0;36m'
