@@ -21,7 +21,7 @@ IP_OCTETS=(${STATIC_IP//./ })
 REVERSE_ZONE="${IP_OCTETS[2]}.${IP_OCTETS[1]}.${IP_OCTETS[0]}.in-addr.arpa"
 LAST_OCTET=${IP_OCTETS[3]}
 
-echo -e "\n${CYAN}[ 1/3 ] Mengatur IP Static pada $IFACE...${NC}"
+echo -e "\n${CYAN}[ 1/3 ] Mengatur IP Static untuk $IFACE...${NC}"
 cat <<EOF > /etc/network/interfaces
 auto lo
 iface lo inet loopback
