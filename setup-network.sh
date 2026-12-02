@@ -1,5 +1,5 @@
 #!/bin/bash
-# --- Fleter Script Interactive Network & DNS + Forwarders ---
+# --- Ukk-Scripts Network & DNS Setup ---
 
 # Warna
 CYAN='\033[0;36m'
