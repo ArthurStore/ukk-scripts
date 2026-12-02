@@ -34,6 +34,7 @@ iface $IFACE inet static
 EOF
 
 echo -e "${CYAN}[ 2/3 ] Konfigurasi DNS Server + Forwarders...${NC}"
+# Ensure packages are up-to-date before installation
 apt update && apt install bind9 bind9utils dnsutils -y
 
 # Konfigurasi Options (FORWARDERS UNTUK INTERNET)
