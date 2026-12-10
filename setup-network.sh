@@ -42,8 +42,8 @@ options {
         directory "/var/cache/bind";
 
         forwarders {
-                8.8.8.8;
-                8.8.4.4;
+                8.8.8.8; # Google Primary
+                8.8.4.4; # Google Secondary
         };
 
         dnssec-validation auto;
