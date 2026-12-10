@@ -7,7 +7,7 @@ GREEN='\033[0;32m'
 NC='\033[0m'
 
 echo -e "${CYAN}------------------------------------------${NC}"
-echo -e "${CYAN}   SETUP INTERAKTIF IP STATIC & DNS      ${NC}"
+echo -e "${CYAN}   SETUP INTERAKTIF IP STATIS & DNS      ${NC}"
 echo -e "${CYAN}------------------------------------------${NC}"
 
 # 1. Input Data Secara Interaktif
