@@ -11,7 +11,7 @@ echo -e "${CYAN}   SETUP INTERAKTIF IP STATIC & DNS      ${NC}"
 echo -e "${CYAN}------------------------------------------${NC}"
 
 # 1. Input Data Secara Interaktif
-read -p "[ ? ] Masukkan Nama Network Interface (contoh: eth0 / ens33): " IFACE
+read -p "[ ? ] Masukkan Nama Interface (contoh: eth0 / ens33): " IFACE
 read -p "[ ? ] Masukkan IP Static (contoh: 10.209.10.70): " STATIC_IP
 read -p "[ ? ] Masukkan Netmask (contoh: 255.255.255.0): " NETMASK
 read -p "[ ? ] Masukkan Gateway (contoh: 10.209.10.1): " GATEWAY
